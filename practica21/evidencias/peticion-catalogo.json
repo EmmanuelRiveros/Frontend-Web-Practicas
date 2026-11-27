@@ -1,0 +1,8 @@
+{
+  "metodo": "GET",
+  "url": "http://localhost:3000/clases",
+  "estado": 200,
+  "authorization": false,
+  "clases": 8,
+  "imagenes": "Servidas por http://localhost:3000/img/"
+}

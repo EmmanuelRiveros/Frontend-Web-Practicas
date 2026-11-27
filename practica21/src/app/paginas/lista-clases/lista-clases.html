@@ -1,0 +1,64 @@
+<div class="encabezado">
+  <div>
+    <h1>Catálogo de clases</h1>
+    <p>Desde la API · Práctica 21</p>
+  </div>
+  <a class="boton" routerLink="/clases/nueva">+ Nueva clase</a>
+</div>
+
+<section class="resumen">
+  <div class="resumen__dato">
+    <span class="resumen__numero">{{ catalogo.visibles().length }}</span>
+    <span class="resumen__texto">clases con este filtro</span>
+  </div>
+  <div class="resumen__dato">
+    <span class="resumen__numero">{{ catalogo.minutosTotales() }}</span>
+    <span class="resumen__texto">minutos a la semana</span>
+  </div>
+</section>
+
+<app-filtro-categoria />
+
+@if (catalogo.error(); as error) {
+  <div class="aviso aviso--error" role="alert">
+    <p>{{ error }}</p>
+    <button class="boton boton--secundario" type="button" (click)="catalogo.reintentar()">Reintentar</button>
+  </div>
+} @else if (catalogo.cargando()) {
+  <div class="rejilla" role="status" aria-label="Cargando clases">
+    <div class="esqueleto"></div>
+    <div class="esqueleto"></div>
+    <div class="esqueleto"></div>
+  </div>
+} @else {
+  <div class="tablero">
+    <div class="rejilla">
+      @for (clase of catalogo.visibles(); track clase.id) {
+        <app-tarjeta-clase
+          [clase]="clase"
+          [activa]="clase.id === catalogo.seleccionada()?.id"
+          (seleccionar)="catalogo.seleccionar($event)" />
+      } @empty {
+        <p class="vacio">No hay clases con ese filtro.</p>
+      }
+    </div>
+
+    <aside class="tarjeta lateral">
+      @if (catalogo.seleccionada(); as c) {
+        <img [src]="apiUrl + c.imagen" [alt]="c.nombre" />
+        <h2>{{ c.nombre }}</h2>
+        <p>{{ c.descripcion }}</p>
+        <div class="dato">
+          <span class="dato__clave">Categoría</span>
+          <span class="dato__valor">{{ c.categoria | titlecase }}</span>
+        </div>
+        <div class="dato">
+          <span class="dato__clave">Duración</span>
+          <span class="dato__valor">{{ c.duracionMin }} min</span>
+        </div>
+      } @else {
+        <p class="vacio">Da clic en una clase para ver su detalle.</p>
+      }
+    </aside>
+  </div>
+}

@@ -1,0 +1,5 @@
+src/styles.css -text
+src/app/config.ts -text
+src/app/servicios/errores.ts -text
+src/app/modelos/clase.ts -text
+public/logo.svg -text

@@ -1,0 +1,30 @@
+{
+  "fecha": "2026-11-27T00:29:16.422Z",
+  "resultados": [
+    {
+      "caso": "Catálogo público desde MySQL",
+      "resultado": "8 clases, 380 minutos, imágenes de la API y GET 200 sin Authorization."
+    },
+    {
+      "caso": "Router y enlace activo",
+      "resultado": "Horarios y Miembros cambian sin recargar el documento."
+    },
+    {
+      "caso": "Formulario inválido",
+      "resultado": "Los controles requeridos muestran sus mensajes al tocarse o guardar."
+    },
+    {
+      "caso": "Validaciones y objeto listo",
+      "resultado": "47 rechazado, mínimos y máximos comprobados, objeto válido visible y ninguna escritura HTTP."
+    },
+    {
+      "caso": "Estado y ruta comodín",
+      "resultado": "El filtro se conserva al navegar y ** redirige al catálogo."
+    },
+    {
+      "caso": "Error y recuperación real",
+      "resultado": "API detenida, aviso, Reintentar y catálogo recuperado sin excepciones de Angular."
+    }
+  ],
+  "escriturasHttp": 0
+}
