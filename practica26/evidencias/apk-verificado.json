@@ -1,0 +1,12 @@
+{
+  "archivo": "P26_00000240694.apk",
+  "bytes": 8479301,
+  "sha256": "f9c76c130888ac51cb5c95cfce9a7a2995532eb88676ddc6359abe532bbfe687",
+  "tipo": "debug",
+  "paquete": "mx.itson.credencial",
+  "webIncluida": true,
+  "archivosWeb": 23,
+  "coincideDistConAndroidYApk": true,
+  "build": "BUILD SUCCESSFUL in 3m 43s",
+  "tareas": 157
+}

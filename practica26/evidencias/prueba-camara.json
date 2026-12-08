@@ -1,0 +1,10 @@
+{
+  "dispositivo": "Camara simulada de Chrome para pruebas automatizadas; no es evidencia de la webcam real",
+  "nombre": "Socio de prueba",
+  "membresia": "premium",
+  "fotoBase64": true,
+  "fotoBytes": 3539,
+  "persistenciaFoto": true,
+  "cancelacionSinError": true,
+  "errors": []
+}

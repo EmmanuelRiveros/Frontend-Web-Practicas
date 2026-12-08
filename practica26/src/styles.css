@@ -1,0 +1,36 @@
+@import '@ionic/angular/css/core.css';
+@import '@ionic/angular/css/normalize.css';
+@import '@ionic/angular/css/structure.css';
+@import '@ionic/angular/css/typography.css';
+@import '@ionic/angular/css/padding.css';
+
+:root {
+  --ion-color-primary: #1fa8e0;
+  --ion-color-primary-rgb: 31, 168, 224;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-shade: #1b94c5;
+  --ion-color-primary-tint: #35b1e3;
+  --ion-toolbar-background: #0f2233;
+  --ion-toolbar-color: #ffffff;
+  --ion-background-color: #f4f7fa;
+  --ion-text-color: #0f2233;
+}
+
+ion-toolbar { padding-top: env(safe-area-inset-top); }
+.credencial-contenedor { max-width: 480px; margin: 20px auto; padding-bottom: env(safe-area-inset-bottom); }
+.gimnasio { color: #467088; font-size: 12px; font-weight: 700; letter-spacing: 2px; margin-bottom: 24px; }
+h1 { font-size: 26px; font-weight: 700; }
+.ayuda { color: #536b7c; line-height: 1.5; }
+.captura { text-align: center; margin: 24px 0; }
+.foto-socio { width: 120px; height: 120px; margin: 0 auto 16px; background: #e0edf4; }
+.foto-socio img { object-fit: cover; }
+ion-list { background: white; border-radius: 12px; margin-bottom: 20px; }
+ion-item { --background: white; --padding-top: 4px; --padding-bottom: 4px; }
+ion-button { min-height: 44px; }
+.credencial { margin: 0; --background: white; border-radius: 18px; }
+.credencial ion-card-content { text-align: center; padding: 28px 20px; }
+.credencial h1 { color: #0f2233; font-size: 25px; line-height: 1.25; overflow-wrap: anywhere; }
+.etiqueta { color: #536b7c; font-size: 12px; letter-spacing: 1.5px; margin-bottom: 24px !important; }
+.foto-guardada { width: 140px; height: 140px; }
+.membresia { color: #087da9; font-weight: 700; text-transform: uppercase; margin-top: 14px !important; }
+.cargando { display: flex; gap: 12px; align-items: center; padding: 24px 0; }

@@ -1,0 +1,61 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Mi credencial</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <main class="credencial-contenedor">
+    <p class="gimnasio">GIMNASIO TITANES</p>
+    @if (aviso(); as a) {
+      <p role="alert"><ion-note color="danger">{{ a }}</ion-note></p>
+    }
+    @if (cargando()) {
+      <div class="cargando" role="status"><ion-spinner /> Cargando credencial…</div>
+    } @else if (almacen.credencial(); as c) {
+      <ion-card class="credencial">
+        <ion-card-content>
+          <p class="etiqueta">CREDENCIAL DEL SOCIO</p>
+          <ion-avatar class="foto-socio foto-guardada">
+            <img [src]="c.foto ?? 'avatar.svg'" alt="Foto del socio" />
+          </ion-avatar>
+          <h1>{{ c.nombre }}</h1>
+          <p class="membresia">Membresía {{ c.membresia === 'basica' ? 'Básica' : c.membresia }}</p>
+        </ion-card-content>
+      </ion-card>
+      <p class="ayuda">Tu credencial está guardada en este dispositivo.</p>
+      <ion-button expand="block" fill="clear" color="danger" [disabled]="ocupado()" (click)="borrar()">
+        Borrar credencial
+      </ion-button>
+    } @else {
+      <h1>Crea tu credencial</h1>
+      <p class="ayuda">Agrega tu foto, escribe tu nombre y elige tu membresía.</p>
+      <div class="captura">
+        <ion-avatar class="foto-socio">
+          <img [src]="foto() ?? 'avatar.svg'" [alt]="foto() ? 'Vista previa de tu foto' : 'Sin foto'" />
+        </ion-avatar>
+        <ion-button [disabled]="camaraAbierta() || ocupado()" (click)="tomarFoto()">
+          {{ foto() ? 'Volver a tomar foto' : 'Tomar foto' }}
+        </ion-button>
+      </div>
+      <form [formGroup]="form" (ngSubmit)="guardar()">
+        <ion-list>
+          <ion-item>
+            <ion-input label="Nombre completo" labelPlacement="floating" formControlName="nombre"
+                       autocomplete="name" errorText="Escribe al menos 3 letras" />
+          </ion-item>
+          <ion-item>
+            <ion-select label="Membresía" formControlName="membresia" interface="popover">
+              <ion-select-option value="basica">Básica</ion-select-option>
+              <ion-select-option value="plus">Plus</ion-select-option>
+              <ion-select-option value="premium">Premium</ion-select-option>
+            </ion-select>
+          </ion-item>
+        </ion-list>
+        <ion-button expand="block" type="submit" [disabled]="ocupado() || camaraAbierta()">
+          {{ ocupado() ? 'Guardando…' : 'Guardar credencial' }}
+        </ion-button>
+      </form>
+    }
+  </main>
+</ion-content>

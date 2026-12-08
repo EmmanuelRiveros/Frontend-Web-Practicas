@@ -1,0 +1,117 @@
+[
+  {
+    "archivo": "avatar.svg",
+    "bytes": 220,
+    "sha256": "68322d9c7e272c5cc1dc0aa1973e3d983051230f85f6e68fff2355ef141bc5f1"
+  },
+  {
+    "archivo": "chunk-ANFWO2OL.js",
+    "bytes": 1624,
+    "sha256": "dad62cf814680d4e5b004bd61c8203c042c17b6d41a75b8be4e315c8fd1062db"
+  },
+  {
+    "archivo": "chunk-AUWBW5NG.js",
+    "bytes": 954,
+    "sha256": "e261aa73c12b9180fcd7de7cb8d1338545d877d3d16a846164e7fcafe5b1d35a"
+  },
+  {
+    "archivo": "chunk-B9AdZ4jD.js",
+    "bytes": 1635,
+    "sha256": "56e648fd8c4d16618d09afa9fa3eca59774650b256aa215265e4605202648912"
+  },
+  {
+    "archivo": "chunk-C798TA8l.js",
+    "bytes": 2723,
+    "sha256": "f757a34df6967db23fe9daacd7977299ec37481b7a2eb2884e4fd7883ae7036c"
+  },
+  {
+    "archivo": "chunk-C_cll46G.js",
+    "bytes": 1330,
+    "sha256": "542c81a32e7f8622d0aaef6f5ae2b673a3b8f21b1449130de2f013cc578e5f91"
+  },
+  {
+    "archivo": "chunk-Ct8QLbbW.js",
+    "bytes": 1177,
+    "sha256": "76b518b70d3e104c04fc2dcf9402962c3ca04ffbe224a2842b67d7de8a985ebb"
+  },
+  {
+    "archivo": "chunk-DNf3DQ3n.js",
+    "bytes": 18820,
+    "sha256": "4480096a623052b152c00cc4276859e272ad44619bf29f1963d47c22e469018a"
+  },
+  {
+    "archivo": "chunk-DTd5QCjH.js",
+    "bytes": 1229,
+    "sha256": "3c63032e4a8296d2b68e9d7d5193e8a6a627caf1f4501da8d2cc3b381dadcc51"
+  },
+  {
+    "archivo": "chunk-DTRC7F6Q.js",
+    "bytes": 226,
+    "sha256": "a34e36221706ee75ba176250e7b64cb3b04eeae80715d9e1a7f04bea66cb8e2d"
+  },
+  {
+    "archivo": "chunk-EJEARK7R.js",
+    "bytes": 536,
+    "sha256": "cb610f6f9455f00749a5bc5fb7328a341dc27730768efa5f7cc94a44975686c6"
+  },
+  {
+    "archivo": "chunk-IOAAMAEO.js",
+    "bytes": 4785,
+    "sha256": "d55c74460dfc3cbe41a70ae8fe0fd3259da4b01ffa51d36ad3660fff5c3910a0"
+  },
+  {
+    "archivo": "chunk-JHB3TTPF.js",
+    "bytes": 211,
+    "sha256": "f1f0c3b638c7485503b59072eb79f4c5dbedc2ea7ba23c79713b71a9d53b4cfb"
+  },
+  {
+    "archivo": "chunk-OVNLYVXG.js",
+    "bytes": 94281,
+    "sha256": "d430404d4e6f42cb40279c47dbe0b8eed4dc577beddc601ebb2631b5e267f871"
+  },
+  {
+    "archivo": "chunk-PARCQRHM.js",
+    "bytes": 18473,
+    "sha256": "ae77a5882d1d6ac33e136d2daf73a78a3729659a7f76cbc9c25953071637fb85"
+  },
+  {
+    "archivo": "chunk-RB6524FD.js",
+    "bytes": 404,
+    "sha256": "769328b17cbd39b4a00d166d754ebb5a1f6cc5db404f9644db5a8a53eafc9e46"
+  },
+  {
+    "archivo": "chunk-SVCW2ZUI.js",
+    "bytes": 705,
+    "sha256": "a6963471cdcb5bb2c9d59cfddf94411d53834a33d471283513d5074ac2b8f735"
+  },
+  {
+    "archivo": "chunk-SWCFGJJZ.js",
+    "bytes": 127,
+    "sha256": "85dda6aa8999a5d08a0014b39023c72215576374f5639b51c8f66d795bccab6b"
+  },
+  {
+    "archivo": "chunk-VNFNTPZS.js",
+    "bytes": 344,
+    "sha256": "20e62b280489eee179daae995beae72e6985ea650ed282aee146441a31526fe0"
+  },
+  {
+    "archivo": "favicon.ico",
+    "bytes": 15086,
+    "sha256": "f9102be80297c0529207607be5277b4f90bca89d65988fa1771b91c7894e815f"
+  },
+  {
+    "archivo": "index.html",
+    "bytes": 4348,
+    "sha256": "f73833dffc3c28cc5627e95047fcb61c47fedaa618c35c89bbdd8eadcb983a5f"
+  },
+  {
+    "archivo": "main-Z34AF432.js",
+    "bytes": 820742,
+    "sha256": "765ef57e45f18860d99048fbc2b9143ae72afdf2a347bbf3628e3efda35c8d5e"
+  },
+  {
+    "archivo": "styles-YVGLP7ES.css",
+    "bytes": 18196,
+    "sha256": "1370b39d77c0254536c9563e7aad7491a17a0356c779e46bd40dea0345a117b0"
+  }
+]

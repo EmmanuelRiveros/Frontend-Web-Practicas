@@ -1,0 +1,13 @@
+{
+  "nombreVacioRechazado": true,
+  "espaciosRechazados": true,
+  "guardar": true,
+  "recargarConserva": true,
+  "borrar": true,
+  "valorGuardado": {
+    "nombre": "Emmanuel Riveros",
+    "membresia": "basica",
+    "foto": null
+  },
+  "erroresJavaScript": []
+}
