@@ -5,12 +5,14 @@
   "nombreGuardadoDesdeFormulario": "Socio de prueba Android",
   "membresia": "basica",
   "foto": null,
-  "capturaNativa": "El intent IMAGE_CAPTURE abrio com.android.camera2/CaptureActivity; la vista de la camara del emulador permanecio negra. Se solicita evidencia del telefono real.",
+  "capturaNativa": "El intent IMAGE_CAPTURE abrió com.android.camera2/CaptureActivity en el emulador, cuya vista permaneció negra. Las capturas del teléfono real confirman la cámara abierta y la credencial guardada con foto.",
   "persistenciaTrasCerrarYAbrir": true,
   "evidenciaTelefonoReal": {
     "fuente": "Capturas proporcionadas por el alumno",
     "fotoRecibidaEnFormulario": true,
     "credencialGuardadaConFoto": true,
-    "membresia": "basica"
+    "membresia": "basica",
+    "appEnMenu": true,
+    "camaraAbierta": true
   }
 }
