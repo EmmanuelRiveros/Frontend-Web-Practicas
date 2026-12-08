@@ -1,0 +1,12 @@
+{
+  "fecha": "2026-12-08T18:35:35.233Z",
+  "actualizacionWorker": "activado sin esperar cerrar las ventanas",
+  "standalone": true,
+  "manifestErrores": [],
+  "sinRedConAmbosServidoresDetenidos": {
+    "clases": 8,
+    "imagenes": 8,
+    "detalle": true
+  },
+  "recuperacion": true
+}

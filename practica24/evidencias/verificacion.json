@@ -1,0 +1,40 @@
+{
+  "fecha": "2026-12-08T18:23:55.036Z",
+  "comprobaciones": [
+    {
+      "caso": "Manifiesto e instalación disponible",
+      "errores": [],
+      "botonReal": true,
+      "display": "standalone"
+    },
+    {
+      "caso": "Caché real",
+      "clases": 2,
+      "imagenes": 8,
+      "precache": "workbox-precache-v2-http://localhost:4173/"
+    },
+    {
+      "caso": "Compartir y copia real",
+      "portapapeles": "http://localhost:4173/clases/1",
+      "alternativaControlada": true
+    },
+    {
+      "caso": "Inscripción real y llamada a vibración",
+      "post": 201,
+      "vibracionSolicitadaMs": 80,
+      "hardwareFisicoNoVerificado": true
+    },
+    {
+      "caso": "Sin red después de recargar",
+      "clases": 8,
+      "imagenes": 8,
+      "detalleVisitado": true,
+      "navigatorOnLine": false
+    },
+    {
+      "caso": "Recuperación de red",
+      "avisoOculto": true,
+      "erroresJavascript": []
+    }
+  ]
+}

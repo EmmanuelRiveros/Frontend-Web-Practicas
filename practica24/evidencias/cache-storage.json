@@ -1,0 +1,37 @@
+{
+  "workbox-precache-v2-http://localhost:4173/": [
+    "http://localhost:4173/registerSW.js?__WB_REVISION__=1872c500de691dce40960bb85481de07",
+    "http://localhost:4173/logo.svg?__WB_REVISION__=af62e83cd9b316bf404942c297b6f15b",
+    "http://localhost:4173/index.html?__WB_REVISION__=681d244461e0115cb295f604d84e1377",
+    "http://localhost:4173/favicon.svg?__WB_REVISION__=7e840862161341271697daa99a40d76b",
+    "http://localhost:4173/screenshots/catalogo-movil.png?__WB_REVISION__=dedbc4bf9278832d941a04d09e8773ca",
+    "http://localhost:4173/screenshots/catalogo-escritorio.png?__WB_REVISION__=8a01ac72591d4a4da6fc16c03fd29013",
+    "http://localhost:4173/icons/icon-maskable-512.png?__WB_REVISION__=20e3883f9f0d64e8afac27341e500d3b",
+    "http://localhost:4173/icons/icon-512.png?__WB_REVISION__=e27e5d08d2f8916ca5ff974a49ad1e26",
+    "http://localhost:4173/icons/icon-192.png?__WB_REVISION__=cb1f5402a9ba16a287f0188135950b31",
+    "http://localhost:4173/icons/apple-touch-icon.png?__WB_REVISION__=bed12546cde2c25a898d082e096eeb83",
+    "http://localhost:4173/assets/PaginaRegistro-X_9_5MTW.js",
+    "http://localhost:4173/assets/PaginaMisInscripciones-CxGlszIF.js",
+    "http://localhost:4173/assets/PaginaEntrar-DxZVcD7F.js",
+    "http://localhost:4173/assets/PaginaClases-CZ7Gy27R.js",
+    "http://localhost:4173/assets/PaginaClase-C2eBHQQF.js",
+    "http://localhost:4173/assets/MensajeError-Bh7GURTE.js",
+    "http://localhost:4173/assets/index-DP51de4T.js",
+    "http://localhost:4173/assets/index-Bx_JsS4G.css",
+    "http://localhost:4173/manifest.webmanifest?__WB_REVISION__=280065ffde20177d95ea704c1b7cf2e2"
+  ],
+  "api-clases": [
+    "http://localhost:3000/clases/1",
+    "http://localhost:3000/clases"
+  ],
+  "api-imagenes": [
+    "http://localhost:3000/img/clase-01.jpg",
+    "http://localhost:3000/img/clase-02.jpg",
+    "http://localhost:3000/img/clase-03.jpg",
+    "http://localhost:3000/img/clase-04.jpg",
+    "http://localhost:3000/img/clase-05.jpg",
+    "http://localhost:3000/img/clase-06.jpg",
+    "http://localhost:3000/img/clase-08.jpg",
+    "http://localhost:3000/img/clase-07.jpg"
+  ]
+}

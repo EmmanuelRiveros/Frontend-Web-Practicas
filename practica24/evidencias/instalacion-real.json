@@ -1,0 +1,11 @@
+{
+  "metodo": "Instalación confirmada por el alumno en Chrome y captura de la ventana instalada",
+  "captura": "04-app-instalada.png",
+  "paginas": [
+    {
+      "url": "http://localhost:4173/clases",
+      "standalone": true,
+      "instalarVisible": false
+    }
+  ]
+}
