@@ -1,0 +1,4 @@
+src/tipos.ts -text
+src/servicios/gimnasio.ts -text
+src/hooks/useClases.ts -text
+evidencias/build-release.log -whitespace

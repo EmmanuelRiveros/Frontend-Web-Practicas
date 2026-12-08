@@ -1,0 +1,24 @@
+{
+  "typecheck": "sin errores",
+  "prebuild": "correcto",
+  "gradle": "BUILD SUCCESSFUL in 4m 4s",
+  "firma": "APK Signature Scheme v2 verificada",
+  "instalacionEmulador": "Success",
+  "catalogo": "consulta la API real, imágenes y tarjetas visibles",
+  "sinPermiso": "Sin permiso de ubicación con catálogo operativo",
+  "telefono": "captura del alumno con catálogo y distancia de 107.1 km",
+  "archivosCompiladosCoincidenConEntrega": [
+    "App.tsx",
+    "app.json",
+    "src/tipos.ts",
+    "src/servicios/api.ts",
+    "src/servicios/gimnasio.ts",
+    "src/hooks/useClases.ts",
+    "src/hooks/useDistancia.ts",
+    "src/componentes/TarjetaClase.tsx",
+    "plugins/withShortCmakePaths.js"
+  ],
+  "gpsEmulador": "No disponible con la imagen virtual; la distancia se comprobó en la captura del teléfono.",
+  "instalacionTelefono": "El alumno aportó la captura del icono Gimnasio Titanes instalado en el menú de aplicaciones.",
+  "sinPermisoCapturaAlumno": "El alumno aportó una captura de Android con el aviso y el catálogo operativo."
+}

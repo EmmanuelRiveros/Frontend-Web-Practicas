@@ -1,0 +1,14 @@
+{
+  "archivo": "P25_00000240694.apk",
+  "bytes": 69182973,
+  "sha256": "aa5eb196694cb13283cdd5c85bbc35442ddefe5c8d53fd2a3c82057767e86c30",
+  "arquitecturas": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+  ],
+  "javascriptIncluido": "assets/index.android.bundle",
+  "paquete": "mx.itson.titanes",
+  "release": true
+}
