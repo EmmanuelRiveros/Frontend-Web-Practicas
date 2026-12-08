@@ -94,7 +94,7 @@ La carpeta evidencias conserva las capturas técnicas y los registros de verific
 
 En Chrome se comprobó el rechazo de nombres inválidos, el guardado con Preferences, la recuperación al recargar y el borrado. Una prueba adicional utiliza una **cámara simulada de Chrome**, identificada como tal, para verificar captura, persistencia de foto, membresía Premium y cancelación. Esa prueba no sustituye las evidencias de webcam y teléfono.
 
-`assembleDebug` terminó con **BUILD SUCCESSFUL in 3m 43s**, 157 tareas ejecutadas. Se verificó la firma v2 del APK de 8 479 301 bytes y la coincidencia de los 23 archivos web entre dist, assets/public y el instalador. En el emulador se comprobó la escritura desde el formulario en SharedPreferences y la recuperación al cerrar y abrir la app. La actividad de cámara abrió, pero su vista permaneció negra en el emulador; las capturas con foto de Android deben tomarse en el teléfono real.
+`assembleDebug` terminó con **BUILD SUCCESSFUL in 3m 43s**, 157 tareas ejecutadas. Se verificó la firma v2 del APK de 8 479 301 bytes y la coincidencia de los 23 archivos web entre dist, assets/public y el instalador. En el emulador se comprobó la escritura desde el formulario en SharedPreferences y la recuperación al cerrar y abrir la app. La actividad de cámara abrió, pero su vista permaneció negra en el emulador; las capturas del teléfono real proporcionadas para el reporte muestran la foto recibida en el formulario y la credencial guardada con membresía Básica.
 
 Se excluyen de Git node_modules, dist, android, ios, .angular/cache, .env y los instaladores APK/AAB. Las carpetas generadas se reproducen con los comandos anteriores.
 

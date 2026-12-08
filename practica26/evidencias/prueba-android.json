@@ -6,5 +6,11 @@
   "membresia": "basica",
   "foto": null,
   "capturaNativa": "El intent IMAGE_CAPTURE abrio com.android.camera2/CaptureActivity; la vista de la camara del emulador permanecio negra. Se solicita evidencia del telefono real.",
-  "persistenciaTrasCerrarYAbrir": true
+  "persistenciaTrasCerrarYAbrir": true,
+  "evidenciaTelefonoReal": {
+    "fuente": "Capturas proporcionadas por el alumno",
+    "fotoRecibidaEnFormulario": true,
+    "credencialGuardadaConFoto": true,
+    "membresia": "basica"
+  }
 }
